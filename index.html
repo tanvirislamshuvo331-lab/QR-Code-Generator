@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f3f6fb; color: #1f2937; }
+    .page { max-width: 650px; margin: 40px auto; padding: 28px; background: white; border-radius: 16px; box-shadow: 0 8px 25px rgba(0,0,0,.08); }
+    h1 { text-align: center; margin-top: 0; color: #2563eb; }
+    p { text-align: center; color: #64748b; }
+    textarea { width: 100%; min-height: 110px; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 16px; resize: vertical; }
+    button { width: 100%; margin-top: 14px; padding: 12px; border: 0; border-radius: 8px; background: #2563eb; color: white; font-size: 16px; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    #qrBox { min-height: 310px; margin-top: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+    #qrImage { max-width: 280px; display: none; }
+    #status { text-align: center; color: #64748b; }
+    #downloadBtn { background: #16a34a; display: none; }
+    #downloadBtn:hover { background: #15803d; }
+    @media (max-width: 700px) { .page { margin: 16px; padding: 20px; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>QR Code Generator</h1>
+    <p>Enter text or a website link to create your QR code.</p>
+    <textarea id="inputText" placeholder="Type text or paste a website link here..."></textarea>
+    <button id="generateBtn">Generate QR Code</button>
+    <div id="qrBox">
+      <img id="qrImage" alt="Generated QR code">
+      <div id="status">Your QR code will appear here.</div>
+    </div>
+    <button id="downloadBtn">Download QR Code</button>
+  </main>
+  <script src="renderer.js"></script>
+</body>
+</html>

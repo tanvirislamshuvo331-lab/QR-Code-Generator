@@ -1,0 +1,19 @@
+QR CODE GENERATOR — START FROM ZERO
+
+FILES INCLUDED
+- package.json: project settings and start command
+- main.js: creates the Electron desktop window and handles QR generation
+- preload.js: connects the window to QR generation
+- index.html: app interface and styling
+- renderer.js: button behavior, QR preview, and download
+
+START IN VS CODE (WINDOWS)
+1. Extract the ZIP to Desktop.
+2. Open VS Code.
+3. Click File > Open Folder... and choose QR-Code-Generator-Starter.
+4. Click Terminal > New Terminal.
+5. Run: npm.cmd install and press Enter. Wait for it to finish.
+6. Run: npm.cmd start and press Enter.
+7. Enter text or a website link, click Generate QR Code, then Download QR Code.
+
+If the window does not open, do not change files. Send a screenshot of Terminal.
